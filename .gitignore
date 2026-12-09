@@ -7,5 +7,5 @@ untracked/*
 .README.md.swp
 *.svg
 *.tmp
-Sync Log *.txt
+Sync Log*.txt
 *.txt.1
