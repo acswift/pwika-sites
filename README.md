@@ -1,13 +1,8 @@
+![Pwika: SVG-based websites built in Adobe Illustrator](images/github_banner.png)
 
-<!-- vim: set foldmethod=marker fmr=###,--- :-->
+# Pwika Sites
 
-![Pwika: SVG-based websites built in Adobe Illustrator][logo]
-
-[logo]: images/github_banner.png "Pwika: SVG-based websites built in Adobe Illustrator"
-
-### Default Pwika Sites
-
-Every new Pwika site starts as a copy of one of these two sites, working demos with pages on animation, fonts, video and more:
+Every new [Pwika](https://github.com/acswift/pwika) site starts as a copy of one of these two sites, working demos with pages on animation, fonts, video and more:
 
 - English: [en.pwika.com](https://en.pwika.com)
 - French: [fr.pwika.com](https://fr.pwika.com)
@@ -16,8 +11,7 @@ Each folder holds a complete site, just as the user sees it on their computer: t
 
 [pwika-admin](https://github.com/acswift/pwika-admin) creates a client's site from these folders: it copies `SYNC` into the new site and loads the JSON. The client then syncs the folder to their computer with [Pwika Sync](https://github.com/acswift/pwika-sync) (Mac) or WinSCP (PC) and goes on from there in Illustrator.
 
----
-### What's Inside
+## What's Inside
 
 ```text
 en-source/SYNC/               the English site (fr-source is the same, in French)
@@ -33,8 +27,9 @@ The folder names inside `SYNC` are the ones the Illustrator panel, Pwika Sync an
 
 The JSON holds the site's content and settings, but no user accounts, sessions or admin history: pwika-admin creates the client's account itself.
 
----
-### License
+Found a bug? Please [open an issue](https://github.com/acswift/pwika-sites/issues).
+
+## License
 
 Copyright (c) Andrew Swift — [CC BY 4.0](LICENSE): the Illustrator files, images and site content can be reused with credit.
 
