@@ -34,3 +34,8 @@ The folder names inside `SYNC` are the ones the Illustrator panel, Pwika Sync an
 The JSON holds the site's content and settings, but no user accounts, sessions or admin history: pwika-admin creates the client's account itself.
 
 ---
+### License
+
+Copyright (c) Andrew Swift — [CC BY 4.0](LICENSE): the Illustrator files, images and site content can be reused with credit.
+
+The fonts in `SYSTEM/Fonts/` keep their own licenses, which are in `SYSTEM/Fonts/Licenses/`.
